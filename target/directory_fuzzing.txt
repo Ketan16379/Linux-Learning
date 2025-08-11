@@ -1,0 +1,13 @@
+# Dirsearch started Mon Aug 11 11:01:47 2025 as: /usr/lib/python3/dist-packages/dirsearch/dirsearch.py -u https://portal.bittentechsolutions.in -w /usr/share/dirbuster/wordlists/directory-list-2.3-medium.txt -o directory_fuzzing.txt
+
+301   194B   https://portal.bittentechsolutions.in/static    -> REDIRECTS TO: https://portal.bittentechsolutions.in/static/
+301   194B   https://portal.bittentechsolutions.in/assets    -> REDIRECTS TO: https://portal.bittentechsolutions.in/assets/
+301   194B   https://portal.bittentechsolutions.in/live    -> REDIRECTS TO: https://portal.bittentechsolutions.in/live/
+301   194B   https://portal.bittentechsolutions.in/diy    -> REDIRECTS TO: https://portal.bittentechsolutions.in/diy/
+301   194B   https://portal.bittentechsolutions.in/locales    -> REDIRECTS TO: https://portal.bittentechsolutions.in/locales/
+404   580B   https://portal.bittentechsolutions.in/27079%5Fclassicpeople2%2Ejpg
+404   580B   https://portal.bittentechsolutions.in/tiki%2Epng
+404   580B   https://portal.bittentechsolutions.in/How_to%2e%2e%2e
+404   580B   https://portal.bittentechsolutions.in/Wanted%2e%2e%2e
+404   580B   https://portal.bittentechsolutions.in/squishdot_rss10%2Etxt
+404   580B   https://portal.bittentechsolutions.in/b33p%2Ehtml
